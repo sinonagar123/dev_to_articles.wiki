@@ -1,4 +1,4 @@
-Welcome to the dev_to_articles wiki!## What is a Variable?
+## What is a Variable?
 
 A variable in Python is a container for storing data values. It acts as a container for data, allowing you to reference and manipulate it throughout your code.In other words it acts like a labeled box where you can store different types of information and retrieve them later.
 
